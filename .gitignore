@@ -1,0 +1,36 @@
+#Binarios y ejecutables compilados en Linux (sin extensión)
+*
+!*/
+!*.*
+!Makefile
+!makefile
+!Dockerfile
+!LICENSE
+!README
+
+#Binarios y librerías explícitas
+*.out
+*.exe
+*.bin
+*.app
+*.elf
+*.o
+*.obj
+*.so
+*.dylib
+*.dll
+*.a
+*.lib
+
+
+build/
+bin/
+obj/
+out/
+*.dSYM/
+core
+vgcore.*
+
+*.swp
+*~
+.vscode/
